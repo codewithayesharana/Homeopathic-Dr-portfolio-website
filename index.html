@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dr. Faiza Hanif — Homeopathic Physician | Holistic Natural Healing</title>
+<meta name="description" content="Dr. Faiza Hanif is a trusted homeopathic physician offering natural, holistic treatment for chronic and acute conditions. Book your consultation today." />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+  :root{
+    --forest:#2d5a3d;
+    --forest-dark:#1e3f2a;
+    --sage:#87a878;
+    --sage-light:#c5d4b8;
+    --gold:#c9a961;
+    --gold-light:#e0c989;
+    --cream:#faf7f0;
+    --cream-warm:#f4ede0;
+    --white:#ffffff;
+    --text:#2c3e2d;
+    --text-muted:#6b7561;
+    --shadow-sm:0 4px 12px rgba(45,90,61,.08);
+    --shadow-md:0 12px 30px rgba(45,90,61,.12);
+    --shadow-lg:0 25px 50px rgba(45,90,61,.18);
+    --radius:14px;
+    --radius-lg:24px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Poppins',sans-serif;
+    color:var(--text);
+    background:var(--cream);
+    line-height:1.7;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4,h5{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.2;color:var(--forest-dark);}
+  a{text-decoration:none;color:inherit;}
+  img{max-width:100%;display:block;}
+  ul{list-style:none;}
+
+  .container{max-width:1240px;margin:0 auto;padding:0 24px;}
+  .section{padding:100px 0;position:relative;}
+  .section-tag{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(135,168,120,.15);
+    color:var(--forest);
+    font-size:.78rem;font-weight:600;
+    letter-spacing:.18em;text-transform:uppercase;
+    padding:8px 18px;border-radius:30px;
+    margin-bottom:18px;
+  }
+  .section-title{font-size:clamp(2.2rem,4vw,3.4rem);margin-bottom:18px;}
+  .section-title .accent{color:var(--gold);font-style:italic;}
+  .section-subtitle{color:var(--text-muted);max-width:640px;font-size:1.05rem;}
+  .center{text-align:center;}
+  .center .section-subtitle{margin:0 auto;}
+
+  /* Buttons */
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:14px 30px;border-radius:50px;
+    font-weight:500;font-size:.95rem;
+    cursor:pointer;border:none;
+    transition:all .35s ease;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--forest);color:var(--cream);}
+  .btn-primary:hover{background:var(--gold);color:var(--forest-dark);transform:translateY(-3px);box-shadow:var(--shadow-md);}
+  .btn-outline{background:transparent;color:var(--forest);border:1.5px solid var(--forest);}
+  .btn-outline:hover{background:var(--forest);color:var(--cream);}
+  .btn-gold{background:var(--gold);color:var(--forest-dark);}
+  .btn-gold:hover{background:var(--forest);color:var(--cream);transform:translateY(-3px);}
+
+  /* ====== TOP BAR ====== */
+  .topbar{
+    background:var(--forest-dark);color:var(--cream);
+    font-size:.85rem;padding:10px 0;
+  }
+  .topbar .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+  .topbar .info{display:flex;gap:22px;flex-wrap:wrap;}
+  .topbar .info a{display:flex;align-items:center;gap:7px;color:var(--cream);opacity:.9;transition:opacity .3s;}
+  .topbar .info a:hover{opacity:1;color:var(--gold-light);}
+  .topbar .socials a{margin-left:14px;color:var(--cream);opacity:.85;transition:.3s;}
+  .topbar .socials a:hover{color:var(--gold-light);opacity:1;transform:translateY(-2px);}
+
+  /* ====== NAV ====== */
+  nav{
+    background:rgba(250,247,240,.95);
+    backdrop-filter:blur(12px);
+    box-shadow:var(--shadow-sm);
+    position:sticky;top:0;z-index:1000;
+  }
+  .nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:18px 0;}
+  .logo{display:flex;align-items:center;gap:12px;}
+  .logo-mark{
+    width:50px;height:50px;border-radius:50%;
+    background:linear-gradient(135deg,var(--forest),var(--sage));
+    display:flex;align-items:center;justify-content:center;
+    color:var(--cream);font-size:1.4rem;
+    box-shadow:0 6px 16px rgba(45,90,61,.25);
+  }
+  .logo-text h3{font-size:1.4rem;letter-spacing:.5px;line-height:1;}
+  .logo-text span{font-size:.72rem;letter-spacing:.25em;color:var(--gold);text-transform:uppercase;font-weight:600;}
+  .nav-links{display:flex;align-items:center;gap:32px;}
+  .nav-links a{
+    font-size:.93rem;font-weight:500;color:var(--text);
+    position:relative;padding:6px 0;transition:color .3s;
+  }
+  .nav-links a::after{
+    content:'';position:absolute;bottom:0;left:0;width:0;height:2px;
+    background:var(--gold);transition:width .3s;
+  }
+  .nav-links a:hover{color:var(--forest);}
+  .nav-links a:hover::after,.nav-links a.active::after{width:100%;}
+  .nav-cta{margin-left:10px;}
+  .menu-toggle{display:none;font-size:1.6rem;background:none;border:none;color:var(--forest);cursor:pointer;}
+
+  /* ====== HERO ====== */
+  .hero{
+    position:relative;
+    padding:90px 0 120px;
+    background:
+      radial-gradient(circle at 20% 20%, rgba(135,168,120,.18), transparent 50%),
+      radial-gradient(circle at 85% 70%, rgba(201,169,97,.15), transparent 50%),
+      linear-gradient(180deg,var(--cream) 0%, var(--cream-warm) 100%);
+    overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;position:relative;z-index:2;}
+  .hero-content .badge{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--white);padding:8px 18px;border-radius:30px;
+    font-size:.82rem;color:var(--forest);font-weight:500;
+    box-shadow:var(--shadow-sm);margin-bottom:24px;
+  }
+  .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--sage);box-shadow:0 0 0 4px rgba(135,168,120,.25);}
+  .hero h1{font-size:clamp(2.6rem,5vw,4.2rem);margin-bottom:22px;}
+  .hero h1 .accent{color:var(--gold);font-style:italic;}
+  .hero p{font-size:1.1rem;color:var(--text-muted);margin-bottom:32px;max-width:540px;}
+  .hero-buttons{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:40px;}
+  .hero-stats{display:flex;gap:38px;flex-wrap:wrap;}
+  .stat .num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;color:var(--forest);font-weight:600;line-height:1;}
+  .stat .label{font-size:.82rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.12em;margin-top:6px;}
+
+  .hero-image{position:relative;}
+  .hero-image .img-frame{
+    position:relative;border-radius:280px 280px 30px 30px;
+    overflow:hidden;box-shadow:var(--shadow-lg);
+    aspect-ratio:4/5;
+  }
+  .hero-image .img-frame img{width:100%;height:100%;object-fit:cover;}
+  .hero-image::before{
+    content:'';position:absolute;inset:-20px -20px auto auto;width:200px;height:200px;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23c9a961' stroke-width='1.5' opacity='.5'%3E%3Ccircle cx='100' cy='100' r='90'/%3E%3Ccircle cx='100' cy='100' r='70'/%3E%3Ccircle cx='100' cy='100' r='50'/%3E%3C/g%3E%3C/svg%3E");
+    background-size:contain;z-index:-1;
+  }
+  .floating-card{
+    position:absolute;background:var(--white);padding:16px 20px;border-radius:14px;
+    box-shadow:var(--shadow-md);display:flex;align-items:center;gap:12px;
+  }
+  .floating-card .icon{width:42px;height:42px;border-radius:12px;background:var(--sage-light);display:flex;align-items:center;justify-content:center;color:var(--forest);font-size:1.1rem;}
+  .floating-card .text strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--forest-dark);}
+  .floating-card .text span{font-size:.78rem;color:var(--text-muted);}
+  .fc-1{top:30px;left:-30px;}
+  .fc-2{bottom:50px;right:-30px;}
+
+  /* botanical decorations */
+  .leaf-deco{position:absolute;pointer-events:none;opacity:.18;z-index:1;}
+  .leaf-deco.l1{top:5%;right:-40px;width:280px;transform:rotate(25deg);}
+  .leaf-deco.l2{bottom:0;left:-50px;width:220px;transform:rotate(-15deg);}
+
+  /* ====== MARQUEE ====== */
+  .marquee{background:var(--forest);color:var(--cream);padding:18px 0;overflow:hidden;position:relative;}
+  .marquee-track{display:flex;gap:60px;white-space:nowrap;animation:scroll 28s linear infinite;}
+  .marquee-track span{display:flex;align-items:center;gap:14px;font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-style:italic;}
+  .marquee-track span i{color:var(--gold);}
+  @keyframes scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  /* ====== ABOUT ====== */
+  .about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:center;}
+  .about-images{position:relative;}
+  .about-images .main-img{
+    border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-lg);
+    aspect-ratio:4/5;
+  }
+  .about-images .main-img img{width:100%;height:100%;object-fit:cover;}
+  .about-images .sub-img{
+    position:absolute;bottom:-30px;right:-30px;width:55%;
+    border-radius:var(--radius);overflow:hidden;border:6px solid var(--cream);
+    box-shadow:var(--shadow-md);aspect-ratio:4/3;
+  }
+  .about-images .sub-img img{width:100%;height:100%;object-fit:cover;}
+  .about-images .exp-badge{
+    position:absolute;top:-30px;left:-30px;background:var(--gold);color:var(--forest-dark);
+    padding:22px 26px;border-radius:var(--radius);box-shadow:var(--shadow-md);text-align:center;
+  }
+  .about-images .exp-badge .num{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:700;line-height:1;}
+  .about-images .exp-badge .txt{font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-top:4px;}
+
+  .about-content h2{margin-bottom:20px;}
+  .about-content p{color:var(--text-muted);margin-bottom:18px;}
+  .signature{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:2rem;color:var(--forest);margin-top:24px;}
+  .signature small{display:block;font-size:.85rem;font-style:normal;color:var(--text-muted);font-family:'Poppins',sans-serif;margin-top:6px;letter-spacing:.1em;text-transform:uppercase;}
+
+  .credentials{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px;}
+  .credential{display:flex;align-items:center;gap:12px;padding:14px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow-sm);}
+  .credential i{color:var(--gold);font-size:1.2rem;}
+  .credential span{font-size:.88rem;font-weight:500;}
+
+  /* ====== SERVICES ====== */
+  .services{background:var(--white);}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:60px;}
+  .service-card{
+    background:var(--cream);border-radius:var(--radius-lg);padding:38px 30px;
+    transition:all .4s ease;border:1px solid transparent;
+    position:relative;overflow:hidden;
+  }
+  .service-card::before{
+    content:'';position:absolute;top:0;left:0;width:100%;height:4px;
+    background:linear-gradient(90deg,var(--forest),var(--gold));
+    transform:scaleX(0);transform-origin:left;transition:transform .4s;
+  }
+  .service-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);background:var(--white);border-color:var(--sage-light);}
+  .service-card:hover::before{transform:scaleX(1);}
+  .service-icon{
+    width:72px;height:72px;border-radius:18px;
+    background:linear-gradient(135deg,var(--sage-light),var(--sage));
+    display:flex;align-items:center;justify-content:center;
+    color:var(--forest-dark);font-size:1.8rem;margin-bottom:24px;
+    transition:transform .4s;
+  }
+  .service-card:hover .service-icon{transform:rotate(-8deg) scale(1.05);}
+  .service-card h3{font-size:1.55rem;margin-bottom:10px;}
+  .service-card p{color:var(--text-muted);font-size:.93rem;margin-bottom:18px;}
+  .service-card a{color:var(--forest);font-weight:500;font-size:.88rem;display:inline-flex;align-items:center;gap:8px;transition:gap .3s;}
+  .service-card a:hover{gap:14px;color:var(--gold);}
+
+  /* ====== CONDITIONS / TREATMENTS ====== */
+  .conditions{background:linear-gradient(180deg,var(--cream-warm),var(--cream));}
+  .conditions-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:60px;}
+  .condition{
+    background:var(--white);padding:28px 22px;border-radius:var(--radius);
+    text-align:center;transition:all .35s;border:1px solid transparent;
+  }
+  .condition:hover{border-color:var(--sage);transform:translateY(-5px);box-shadow:var(--shadow-md);}
+  .condition .icon{
+    width:60px;height:60px;border-radius:50%;
+    background:rgba(135,168,120,.15);color:var(--forest);
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.5rem;margin:0 auto 16px;
+    transition:all .35s;
+  }
+  .condition:hover .icon{background:var(--forest);color:var(--cream);}
+  .condition h4{font-size:1.2rem;margin-bottom:6px;}
+  .condition p{font-size:.82rem;color:var(--text-muted);}
+
+  /* ====== APPROACH ====== */
+  .approach-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+  .approach-content h2{margin-bottom:18px;}
+  .approach-content > p{color:var(--text-muted);margin-bottom:30px;}
+  .approach-step{display:flex;gap:18px;margin-bottom:24px;}
+  .approach-step .step-num{
+    flex-shrink:0;width:46px;height:46px;border-radius:50%;
+    background:var(--forest);color:var(--cream);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:600;
+  }
+  .approach-step h4{font-size:1.3rem;margin-bottom:6px;}
+  .approach-step p{font-size:.92rem;color:var(--text-muted);}
+
+  .approach-image{position:relative;}
+  .approach-image .img-card{
+    border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-lg);aspect-ratio:1/1;
+  }
+  .approach-image .img-card img{width:100%;height:100%;object-fit:cover;}
+  .approach-image .quote-card{
+    position:absolute;bottom:-30px;left:-30px;background:var(--forest);color:var(--cream);
+    padding:24px 28px;border-radius:var(--radius);max-width:280px;box-shadow:var(--shadow-lg);
+  }
+  .approach-image .quote-card p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.2rem;color:var(--cream);line-height:1.4;}
+  .approach-image .quote-card .author{font-size:.82rem;color:var(--gold-light);margin-top:10px;letter-spacing:.1em;text-transform:uppercase;}
+
+  /* ====== TESTIMONIALS ====== */
+  .testimonials{background:var(--forest-dark);color:var(--cream);position:relative;overflow:hidden;}
+  .testimonials::before{
+    content:'';position:absolute;inset:0;
+    background:radial-gradient(circle at 30% 50%, rgba(135,168,120,.12), transparent 50%);
+  }
+  .testimonials .section-title{color:var(--cream);}
+  .testimonials .section-tag{background:rgba(201,169,97,.2);color:var(--gold-light);}
+  .testimonials .section-subtitle{color:rgba(250,247,240,.7);}
+
+  .testimonial-slider{max-width:900px;margin:60px auto 0;position:relative;}
+  .testimonial-track{overflow:hidden;}
+  .testimonial-slides{display:flex;transition:transform .6s cubic-bezier(.4,0,.2,1);}
+  .testimonial{
+    min-width:100%;padding:50px 60px;
+    background:rgba(255,255,255,.06);backdrop-filter:blur(10px);
+    border:1px solid rgba(201,169,97,.2);
+    border-radius:var(--radius-lg);text-align:center;
+  }
+  .testimonial .stars{color:var(--gold);margin-bottom:20px;font-size:1.1rem;letter-spacing:3px;}
+  .testimonial .quote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.6rem;line-height:1.5;margin-bottom:30px;color:var(--cream);}
+  .testimonial .author-info{display:flex;align-items:center;justify-content:center;gap:14px;}
+  .testimonial .author-info img{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);}
+  .testimonial .author-info .name{font-weight:600;font-size:1.05rem;}
+  .testimonial .author-info .role{font-size:.82rem;color:var(--gold-light);}
+  .slider-nav{display:flex;justify-content:center;align-items:center;gap:24px;margin-top:40px;}
+  .slider-nav button{
+    width:48px;height:48px;border-radius:50%;
+    background:transparent;border:1.5px solid rgba(201,169,97,.5);
+    color:var(--gold-light);cursor:pointer;transition:all .3s;font-size:1rem;
+  }
+  .slider-nav button:hover{background:var(--gold);color:var(--forest-dark);border-color:var(--gold);}
+  .slider-dots{display:flex;gap:8px;}
+  .slider-dots button{width:10px;height:10px;border-radius:50%;background:rgba(201,169,97,.3);border:none;padding:0;cursor:pointer;}
+  .slider-dots button.active{background:var(--gold);width:30px;border-radius:5px;}
+
+  /* ====== FAQ ====== */
+  .faq-grid{max-width:840px;margin:50px auto 0;}
+  .faq-item{
+    background:var(--white);border-radius:var(--radius);margin-bottom:14px;
+    box-shadow:var(--shadow-sm);overflow:hidden;
+  }
+  .faq-q{
+    padding:22px 28px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;
+    font-weight:500;color:var(--forest-dark);font-size:1.02rem;transition:all .3s;
+  }
+  .faq-q:hover{color:var(--gold);}
+  .faq-q i{transition:transform .3s;color:var(--gold);font-size:1.1rem;}
+  .faq-item.open .faq-q i{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease;padding:0 28px;}
+  .faq-item.open .faq-a{max-height:300px;padding:0 28px 22px;}
+  .faq-a p{color:var(--text-muted);font-size:.94rem;}
+
+  /* ====== APPOINTMENT ====== */
+  .appointment{
+    background:
+      radial-gradient(circle at 80% 20%, rgba(201,169,97,.15), transparent 50%),
+      linear-gradient(180deg,var(--cream) 0%, var(--cream-warm) 100%);
+  }
+  .appointment-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:center;}
+  .appointment-info h2{margin-bottom:20px;}
+  .appointment-info > p{color:var(--text-muted);margin-bottom:30px;}
+  .contact-method{display:flex;gap:16px;align-items:center;margin-bottom:22px;}
+  .contact-method .icon{
+    width:50px;height:50px;border-radius:14px;background:var(--white);
+    display:flex;align-items:center;justify-content:center;color:var(--forest);font-size:1.2rem;
+    box-shadow:var(--shadow-sm);flex-shrink:0;
+  }
+  .contact-method .label{font-size:.78rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.1em;}
+  .contact-method .value{font-weight:600;color:var(--forest-dark);}
+  .hours-card{
+    background:var(--forest);color:var(--cream);padding:30px;border-radius:var(--radius-lg);margin-top:30px;
+  }
+  .hours-card h4{color:var(--cream);font-size:1.4rem;margin-bottom:18px;display:flex;align-items:center;gap:10px;}
+  .hours-card h4 i{color:var(--gold);}
+  .hours-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed rgba(250,247,240,.15);font-size:.92rem;}
+  .hours-row:last-child{border:none;}
+  .hours-row .day{color:rgba(250,247,240,.85);}
+  .hours-row .time{color:var(--gold-light);font-weight:500;}
+
+  .appointment-form{
+    background:var(--white);padding:42px;border-radius:var(--radius-lg);
+    box-shadow:var(--shadow-lg);
+  }
+  .appointment-form h3{font-size:1.8rem;margin-bottom:6px;}
+  .appointment-form .sub{color:var(--text-muted);font-size:.9rem;margin-bottom:28px;}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+  .form-group{margin-bottom:16px;}
+  .form-group label{display:block;font-size:.82rem;font-weight:500;color:var(--forest-dark);margin-bottom:6px;}
+  .form-group label .req{color:var(--gold);}
+  .form-group input,.form-group select,.form-group textarea{
+    width:100%;padding:13px 16px;border:1.5px solid var(--sage-light);
+    border-radius:10px;background:var(--cream);font-family:inherit;font-size:.92rem;color:var(--text);
+    transition:all .3s;
+  }
+  .form-group input:focus,.form-group select:focus,.form-group textarea:focus{
+    outline:none;border-color:var(--forest);background:var(--white);box-shadow:0 0 0 4px rgba(45,90,61,.08);
+  }
+  .form-group textarea{resize:vertical;min-height:90px;}
+  .form-submit{
+    width:100%;padding:16px;background:var(--forest);color:var(--cream);
+    border:none;border-radius:10px;font-size:1rem;font-weight:500;cursor:pointer;
+    transition:all .3s;font-family:inherit;display:flex;align-items:center;justify-content:center;gap:10px;
+  }
+  .form-submit:hover{background:var(--gold);color:var(--forest-dark);}
+  .form-message{padding:14px;border-radius:10px;margin-top:16px;font-size:.9rem;display:none;}
+  .form-message.success{display:block;background:rgba(135,168,120,.15);color:var(--forest);border:1px solid var(--sage);}
+
+  /* ====== FOOTER ====== */
+  footer{background:var(--forest-dark);color:var(--cream);padding:70px 0 0;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(250,247,240,.1);}
+  .footer-about .logo-text h3{color:var(--cream);}
+  .footer-about p{color:rgba(250,247,240,.7);font-size:.92rem;margin:20px 0;}
+  .footer-socials{display:flex;gap:12px;}
+  .footer-socials a{
+    width:40px;height:40px;border-radius:50%;
+    background:rgba(255,255,255,.06);color:var(--cream);
+    display:flex;align-items:center;justify-content:center;
+    transition:all .3s;
+  }
+  .footer-socials a:hover{background:var(--gold);color:var(--forest-dark);transform:translateY(-3px);}
+  .footer-col h4{color:var(--cream);font-size:1.25rem;margin-bottom:22px;}
+  .footer-col ul li{margin-bottom:12px;}
+  .footer-col ul li a{color:rgba(250,247,240,.75);font-size:.92rem;transition:all .3s;display:inline-flex;align-items:center;gap:8px;}
+  .footer-col ul li a:hover{color:var(--gold);padding-left:6px;}
+  .footer-contact li{display:flex;gap:12px;align-items:flex-start;color:rgba(250,247,240,.75);font-size:.92rem;margin-bottom:14px;}
+  .footer-contact li i{color:var(--gold);margin-top:4px;}
+  .footer-bottom{padding:24px 0;text-align:center;color:rgba(250,247,240,.6);font-size:.85rem;}
+  .footer-bottom a{color:var(--gold-light);}
+
+  /* WhatsApp Float */
+  .whatsapp-float{
+    position:fixed;bottom:30px;left:30px;z-index:999;
+    width:55px;height:55px;border-radius:50%;background:#25d366;color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:1.6rem;
+    box-shadow:0 8px 24px rgba(37,211,102,.4);transition:transform .3s;
+  }
+  .whatsapp-float:hover{transform:scale(1.1) rotate(5deg);}
+
+  /* Scroll Reveal */
+  .reveal{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s ease;}
+  .reveal.visible{opacity:1;transform:translateY(0);}
+
+  /* Page Loader */
+  .loader{
+    position:fixed;inset:0;background:var(--cream);z-index:9999;
+    display:flex;align-items:center;justify-content:center;flex-direction:column;
+    transition:opacity .6s,visibility .6s;
+  }
+  .loader.hidden{opacity:0;visibility:hidden;}
+  .loader .leaf{
+    width:60px;height:60px;border-radius:50%;
+    border:3px solid var(--sage-light);border-top-color:var(--forest);
+    animation:spin 1s linear infinite;
+  }
+  @keyframes spin{to{transform:rotate(360deg);}}
+  .loader p{margin-top:20px;color:var(--forest);font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.2rem;}
+
+  /* ====== RESPONSIVE ====== */
+  @media(max-width:992px){
+    .hero-grid,.about-grid,.approach-grid,.appointment-grid{grid-template-columns:1fr;gap:60px;}
+    .services-grid{grid-template-columns:repeat(2,1fr);}
+    .conditions-grid{grid-template-columns:repeat(3,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;gap:30px;}
+    .fc-1{left:10px;}
+    .fc-2{right:10px;}
+    .about-images .sub-img{right:0;}
+    .approach-image .quote-card{left:0;}
+  }
+  @media(max-width:768px){
+    .section{padding:70px 0;}
+    .nav-links{
+      position:fixed;top:0;right:-100%;height:100vh;width:80%;max-width:320px;
+      background:var(--cream);flex-direction:column;justify-content:center;
+      align-items:flex-start;padding:40px;gap:24px;box-shadow:-10px 0 40px rgba(0,0,0,.15);
+      transition:right .4s ease;
+    }
+    .nav-links.open{right:0;}
+    .nav-links a{font-size:1.1rem;}
+    .menu-toggle{display:block;z-index:1001;}
+    .menu-toggle.open{color:var(--forest);}
+    .topbar .info{font-size:.78rem;gap:14px;}
+    .topbar .socials{display:none;}
+    .hero{padding:60px 0 80px;}
+    .hero-stats{gap:24px;}
+    .services-grid,.conditions-grid,.form-row{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    .testimonial{padding:35px 25px;}
+    .testimonial .quote{font-size:1.25rem;}
+    .appointment-form{padding:30px 24px;}
+    .about-images .exp-badge{left:0;top:-20px;padding:16px 20px;}
+    .about-images .exp-badge .num{font-size:2rem;}
+    .floating-card{padding:10px 14px;}
+    .floating-card .text strong{font-size:1rem;}
+  }
+</style>
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="leaf"></div>
+  <p>Healing naturally…</p>
+</div>
+
+<!-- Top Bar -->
+<div class="topbar">
+  <div class="container">
+    <div class="info">
+      <a href="tel:+923001234567"><i class="fas fa-phone-alt"></i> +92 300 1234567</a>
+      <a href="mailto:info@drfaizahanif.com"><i class="fas fa-envelope"></i> info@drfaizahanif.com</a>
+      <span><i class="fas fa-map-marker-alt"></i> Clinic: 12-B, Gulberg III, Lahore</span>
+    </div>
+    <div class="socials">
+      <span>Follow:</span>
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- Navigation -->
+<nav>
+  <div class="container nav-wrap">
+    <a href="#home" class="logo">
+      <div class="logo-mark"><i class="fas fa-leaf"></i></div>
+      <div class="logo-text">
+        <h3>Dr. Faiza Hanif</h3>
+        <span>Homeopathic Physician</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#conditions">Treatments</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#appointment" class="btn btn-primary nav-cta">Book Appointment</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <svg class="leaf-deco l1" viewBox="0 0 200 200"><path d="M100 20 Q150 80 100 180 Q50 80 100 20 Z" fill="var(--sage)"/><line x1="100" y1="20" x2="100" y2="180" stroke="var(--forest)" stroke-width="2"/></svg>
+  <svg class="leaf-deco l2" viewBox="0 0 200 200"><path d="M100 20 Q150 80 100 180 Q50 80 100 20 Z" fill="var(--gold)"/></svg>
+
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="badge"><span class="dot"></span> Accepting new patients · Online & in-clinic</div>
+        <h1>Gentle Healing, <span class="accent">Rooted in</span> Nature.</h1>
+        <p>I'm Dr. Faiza Hanif, a homeopathic physician dedicated to treating the person — not just the disease. Through individualized natural remedies, I help you restore lasting balance of body, mind and spirit.</p>
+        <div class="hero-buttons">
+          <a href="#appointment" class="btn btn-primary">Book a Consultation <i class="fas fa-arrow-right"></i></a>
+          <a href="#services" class="btn btn-outline">Explore Treatments</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><div class="num">12+</div><div class="label">Years Experience</div></div>
+          <div class="stat"><div class="num">5,000+</div><div class="label">Patients Treated</div></div>
+          <div class="stat"><div class="num">98%</div><div class="label">Satisfaction</div></div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="img-frame">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80" alt="Dr. Faiza Hanif — Homeopathic Doctor" />
+        </div>
+        <div class="floating-card fc-1">
+          <div class="icon"><i class="fas fa-leaf"></i></div>
+          <div class="text"><strong>100% Natural</strong><span>Safe & side-effect free</span></div>
+        </div>
+        <div class="floating-card fc-2">
+          <div class="icon"><i class="fas fa-user-md"></i></div>
+          <div class="text"><strong>Personalized</strong><span>Holistic care plan</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span><i class="fas fa-leaf"></i> Holistic Healing</span>
+    <span><i class="fas fa-heart"></i> Personalized Care</span>
+    <span><i class="fas fa-seedling"></i> Natural Remedies</span>
+    <span><i class="fas fa-spa"></i> Mind Body Balance</span>
+    <span><i class="fas fa-leaf"></i> Gentle Medicine</span>
+    <span><i class="fas fa-heart"></i> Personalized Care</span>
+    <span><i class="fas fa-seedling"></i> Natural Remedies</span>
+    <span><i class="fas fa-spa"></i> Mind Body Balance</span>
+    <span><i class="fas fa-leaf"></i> Gentle Medicine</span>
+  </div>
+</div>
+
+<!-- About -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-images reveal">
+        <div class="main-img">
+          <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80" alt="Dr. Faiza Hanif at her clinic" />
+        </div>
+        <div class="sub-img">
+          <img src="https://images.unsplash.com/photo-1611073761489-8b8e1c5e5b95?auto=format&fit=crop&w=600&q=80" alt="Homeopathic remedies" />
+        </div>
+        <div class="exp-badge">
+          <div class="num">12+</div>
+          <div class="txt">Years of Practice</div>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <span class="section-tag"><i class="fas fa-user"></i> About the Doctor</span>
+        <h2>Meet <span style="color:var(--gold);font-style:italic;">Dr. Faiza Hanif</span></h2>
+        <p>Dr. Faiza Hanif is a qualified and compassionate homeopathic physician with over a decade of clinical experience. She holds a DHMS (Diploma in Homeopathic Medicine & Surgery) and is a registered practitioner with the National Council for Homeopathy.</p>
+        <p>Her philosophy is simple — every individual is unique, and so is their healing journey. Rather than suppressing symptoms, she works to uncover the root cause of illness and stimulates the body's natural ability to heal itself using classical homeopathy.</p>
+        <p>From chronic conditions to acute ailments, women's health to pediatric care, Dr. Faiza blends time-tested homeopathic principles with a warm, patient-first approach.</p>
+
+        <div class="credentials">
+          <div class="credential"><i class="fas fa-graduation-cap"></i><span>DHMS — Homeopathic Medicine</span></div>
+          <div class="credential"><i class="fas fa-certificate"></i><span>Registered with NCH Pakistan</span></div>
+          <div class="credential"><i class="fas fa-stethoscope"></i><span>Classical Homeopathy Specialist</span></div>
+          <div class="credential"><i class="fas fa-award"></i><span>Member, Homeopathic Medical Assoc.</span></div>
+        </div>
+
+        <div class="signature">
+          Dr. Faiza Hanif
+          <small>Homeopathic Physician</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="center reveal">
+      <span class="section-tag"><i class="fas fa-hand-holding-heart"></i> Our Services</span>
+      <h2 class="section-title">Comprehensive <span class="accent">Holistic Care</span></h2>
+      <p class="section-subtitle">From chronic conditions to everyday wellness, every treatment plan is carefully individualized to your unique physical, mental and emotional picture.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fas fa-venus"></i></div>
+        <h3>Women's Health</h3>
+        <p>PCOS, menstrual disorders, pregnancy care, menopause support, fertility issues and hormonal balance — treated gently and naturally.</p>
+        <a href="#appointment">Schedule a visit <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fas fa-baby"></i></div>
+        <h3>Pediatric Care</h3>
+        <p>Safe, side-effect-free remedies for children — recurrent infections, allergies, behavioral issues, growth and immunity building.</p>
+        <a href="#appointment">Schedule a visit <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fas fa-brain"></i></div>
+        <h3>Mental Wellbeing</h3>
+        <p>Anxiety, depression, insomnia, stress and emotional imbalances addressed through deep-acting constitutional remedies.</p>
+        <a href="#appointment">Schedule a visit <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fas fa-allergies"></i></div>
+        <h3>Allergy & Skin</h3>
+        <p>Eczema, psoriasis, urticaria, acne, allergic rhinitis and asthma — long-lasting relief by correcting the immune response.</p>
+        <a href="#appointment">Schedule a visit <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fas fa-bone"></i></div>
+        <h3>Chronic Disorders</h3>
+        <p>Arthritis, thyroid disorders, digestive issues, migraine, hypertension and diabetes — managed holistically for sustained wellness.</p>
+        <a href="#appointment">Schedule a visit <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fas fa-shield-heart"></i></div>
+        <h3>Immunity & Wellness</h3>
+        <p>Constitutional treatment to strengthen vitality, prevent recurrent illnesses and optimize overall health for the whole family.</p>
+        <a href="#appointment">Schedule a visit <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Conditions -->
+<section class="section conditions" id="conditions">
+  <div class="container">
+    <div class="center reveal">
+      <span class="section-tag"><i class="fas fa-notes-medical"></i> Conditions Treated</span>
+      <h2 class="section-title">What We <span class="accent">Treat</span></h2>
+      <p class="section-subtitle">Homeopathy offers effective support for a wide spectrum of acute and chronic conditions — gently, safely and without side effects.</p>
+    </div>
+    <div class="conditions-grid">
+      <div class="condition reveal"><div class="icon"><i class="fas fa-head-side-virus"></i></div><h4>Migraine</h4><p>Recurrent headaches</p></div>
+      <div class="condition reveal"><div class="icon"><i class="fas fa-lungs"></i></div><h4>Asthma</h4><p>Breathing disorders</p></div>
+      <div class="condition reveal"><div class="icon"><i class="fas fa-allergies"></i></div><h4>Allergies</h4><p>Seasonal & food</p></div>
+      <div class="condition reveal"><div class="icon"><i class="fas fa-spa"></i></div><h4>Eczema</h4><p>Skin conditions</p></div>
+      <div class="condition reveal"><div class="icon"><i class="fas fa-female"></i></div><h4>PCOS</h4><p>Hormonal balance</p></div>
+      <div class="condition reveal"><div class="icon"><i class="fas fa-tooth"></i></div><h4>Tonsillitis</h4><p>Recurrent infections</p></div>
+      <div class="condition reveal"><div class="icon"><i class="fas fa-bone"></i></div><h4>Arthritis</h4><p>Joint pains</p></div>
+      <div class="condition reveal"><div class="icon"><i class="fas fa-tummy"></i></div><h4>IBS</h4><p>Digestive issues</p></div>
+      <div class="condition reveal"><div class="icon"><i class="fas fa-bed"></i></div><h4>Insomnia</h4><p>Sleep disorders</p></div>
+      <div class="condition reveal"><div class="icon"><i class="fas fa-heart-crack"></i></div><h4>Anxiety</h4><p>Mental wellness</p></div>
+      <div class="condition reveal"><div class="icon"><i class="fas fa-virus"></i></div><h4>Sinusitis</h4><p>Chronic sinus</p></div>
+      <div class="condition reveal"><div class="icon"><i class="fas fa-weight"></i></div><h4>Obesity</h4><p>Weight management</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Approach -->
+<section class="section" id="approach">
+  <div class="container">
+    <div class="approach-grid">
+      <div class="approach-content reveal">
+        <span class="section-tag"><i class="fas fa-route"></i> Our Approach</span>
+        <h2 class="section-title">A Healing Journey, <span class="accent">Step by Step</span></h2>
+        <p>True healing is not about quick fixes — it's a thoughtful, individualized process that respects your body's wisdom and pace.</p>
+
+        <div class="approach-step">
+          <div class="step-num">1</div>
+          <div><h4>Detailed Case Taking</h4><p>A 60–90 minute consultation where we explore your physical symptoms, emotional patterns, lifestyle, history and temperament.</p></div>
+        </div>
+        <div class="approach-step">
+          <div class="step-num">2</div>
+          <div><h4>Individualized Analysis</h4><p>Your case is studied holistically to identify the constitutional remedy that matches your unique symptom picture.</p></div>
+        </div>
+        <div class="approach-step">
+          <div class="step-num">3</div>
+          <div><h4>Personalized Remedy</h4><p>A carefully selected homeopathic medicine in the correct potency and dosage — safe for all ages.</p></div>
+        </div>
+        <div class="approach-step">
+          <div class="step-num">4</div>
+          <div><h4>Follow-up & Support</h4><p>Regular follow-ups to track progress, adjust remedies and guide diet, lifestyle and long-term wellness.</p></div>
+        </div>
+      </div>
+      <div class="approach-image reveal">
+        <div class="img-card">
+          <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80" alt="Homeopathic consultation" />
+        </div>
+        <div class="quote-card">
+          <p>"The physician's highest calling is to heal the whole person — body, mind and spirit."</p>
+          <div class="author">— Dr. Faiza Hanif</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <div class="center reveal">
+      <span class="section-tag"><i class="fas fa-quote-right"></i> Patient Stories</span>
+      <h2 class="section-title">Hearts We've <span class="accent" style="color:var(--gold-light);">Touched</span></h2>
+      <p class="section-subtitle">Real stories from real patients who chose the natural path to healing.</p>
+    </div>
+
+    <div class="testimonial-slider reveal">
+      <div class="testimonial-track">
+        <div class="testimonial-slides" id="testimonialSlides">
+          <div class="testimonial">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="quote">"After years of struggling with PCOS and irregular cycles, Dr. Faiza's homeopathic treatment brought my hormones into balance within months. I feel like myself again — naturally, without any side effects."</p>
+            <div class="author-info">
+              <img src="https://i.pravatar.cc/150?img=44" alt="Ayesha K." />
+              <div><div class="name">Ayesha Khan</div><div class="role">PCOS Patient</div></div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="quote">"My 6-year-old used to fall sick every other week with tonsillitis. Since starting constitutional treatment with Dr. Faiza, his immunity has improved remarkably. She's incredibly patient and caring with children."</p>
+            <div class="author-info">
+              <img src="https://i.pravatar.cc/150?img=32" alt="Sana M." />
+              <div><div class="name">Sana Malik</div><div class="role">Mother of Patient</div></div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="quote">"Chronic eczema that steroids couldn't fix for years — cleared in 5 months under Dr. Faiza's care. Her detailed case-taking and genuine concern make all the difference. Highly recommend."</p>
+            <div class="author-info">
+              <img src="https://i.pravatar.cc/150?img=12" alt="Bilal R." />
+              <div><div class="name">Bilal Raza</div><div class="role">Skin Patient</div></div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="quote">"I came to Dr. Faiza for anxiety and insomnia. Within weeks I was sleeping better and feeling calmer. She doesn't just prescribe medicine — she truly listens and heals from the root."</p>
+            <div class="author-info">
+              <img src="https://i.pravatar.cc/150?img=20" alt="Hina A." />
+              <div><div class="name">Hina Aslam</div><div class="role">Mental Wellness Patient</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-nav">
+        <button id="prevBtn" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button id="nextBtn" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="center reveal">
+      <span class="section-tag"><i class="fas fa-question-circle"></i> Common Questions</span>
+      <h2 class="section-title">Frequently <span class="accent">Asked</span></h2>
+      <p class="section-subtitle">Everything you'd like to know before beginning your homeopathic journey.</p>
+    </div>
+    <div class="faq-grid reveal">
+      <div class="faq-item">
+        <div class="faq-q">Is homeopathy safe for children and pregnant women? <i class="fas fa-plus"></i></div>
+        <div class="faq-a"><p>Yes, absolutely. Homeopathic remedies are highly diluted, non-toxic and free from chemical side effects, making them safe for infants, children, pregnant and nursing women, and the elderly.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How long does treatment take to show results? <i class="fas fa-plus"></i></div>
+        <div class="faq-a"><p>Acute conditions often respond within hours to days, while chronic issues may take weeks to months depending on the depth and duration of the illness. Patience and consistent follow-ups are key to lasting healing.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I take homeopathy alongside my conventional medicines? <i class="fas fa-plus"></i></div>
+        <div class="faq-a"><p>Yes. Homeopathy can work alongside conventional treatment. Never stop prescribed medication abruptly — we'll work with your overall care plan and adjust as your condition improves.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you offer online consultations? <i class="fas fa-plus"></i></div>
+        <div class="faq-a"><p>Yes. Dr. Faiza offers secure video consultations for patients across Pakistan and abroad. Medicines are dispatched via courier. Use the appointment form to book your online session.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What is the cost of a consultation? <i class="fas fa-plus"></i></div>
+        <div class="faq-a"><p>First consultation (60–90 min): PKR 3,000. Follow-ups (30 min): PKR 1,500. Online consultations are billed the same. Medicines are usually included for the first month.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What should I prepare for my first visit? <i class="fas fa-plus"></i></div>
+        <div class="faq-a"><p>Bring a list of your current symptoms, past medical history, any reports or tests, medications you're taking, and be ready to share details about your temperament, sleep, appetite and lifestyle. The more we know, the better we heal.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Appointment -->
+<section class="section appointment" id="appointment">
+  <div class="container">
+    <div class="appointment-grid">
+      <div class="appointment-info reveal" id="contact">
+        <span class="section-tag"><i class="fas fa-calendar-check"></i> Book a Visit</span>
+        <h2 class="section-title">Begin Your <span class="accent">Healing Journey</span></h2>
+        <p>Take the first step toward natural, lasting wellness. Schedule a personalized consultation with Dr. Faiza Hanif today — in-clinic or online.</p>
+
+        <div class="contact-method">
+          <div class="icon"><i class="fas fa-phone-alt"></i></div>
+          <div><div class="label">Call / WhatsApp</div><div class="value">+92 300 1234567</div></div>
+        </div>
+        <div class="contact-method">
+          <div class="icon"><i class="fas fa-envelope"></i></div>
+          <div><div class="label">Email</div><div class="value">info@drfaizahanif.com</div></div>
+        </div>
+        <div class="contact-method">
+          <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div><div class="label">Clinic Address</div><div class="value">12-B, Gulberg III, Lahore, Pakistan</div></div>
+        </div>
+
+        <div class="hours-card">
+          <h4><i class="fas fa-clock"></i> Clinic Hours</h4>
+          <div class="hours-row"><span class="day">Monday – Wednesday</span><span class="time">9:00 AM – 2:00 PM</span></div>
+          <div class="hours-row"><span class="day">Thursday – Friday</span><span class="time">4:00 PM – 8:00 PM</span></div>
+          <div class="hours-row"><span class="day">Saturday</span><span class="time">10:00 AM – 4:00 PM</span></div>
+          <div class="hours-row"><span class="day">Sunday</span><span class="time">Closed</span></div>
+        </div>
+      </div>
+
+      <form class="appointment-form reveal" id="appointmentForm" novalidate>
+        <h3>Request an Appointment</h3>
+        <p class="sub">Fill in your details and we'll confirm within 24 hours.</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name <span class="req">*</span></label>
+            <input type="text" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label>Phone <span class="req">*</span></label>
+            <input type="tel" name="phone" placeholder="+92 300 0000000" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label>Age</label>
+            <input type="number" name="age" min="0" max="120" placeholder="Years" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Preferred Date <span class="req">*</span></label>
+            <input type="date" name="date" id="dateField" required />
+          </div>
+          <div class="form-group">
+            <label>Preferred Time <span class="req">*</span></label>
+            <input type="time" name="time" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Consultation Type <span class="req">*</span></label>
+          <select name="type" required>
+            <option value="">Select type</option>
+            <option>In-Clinic Visit</option>
+            <option>Online Video Consultation</option>
+            <option>Home Visit (Lahore only)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Primary Concern / Symptoms</label>
+          <textarea name="message" placeholder="Briefly describe your symptoms or condition..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">
+          <i class="fas fa-paper-plane"></i> Send Appointment Request
+        </button>
+        <div class="form-message" id="formMessage">
+          <i class="fas fa-check-circle"></i> Thank you! Your appointment request has been received. We'll contact you within 24 hours to confirm.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="logo">
+          <div class="logo-mark"><i class="fas fa-leaf"></i></div>
+          <div class="logo-text">
+            <h3>Dr. Faiza Hanif</h3>
+            <span>Homeopathic Physician</span>
+          </div>
+        </div>
+        <p>Bringing gentle, natural and individualized healing to families since 2012. Treating the person — not just the disease.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home"><i class="fas fa-angle-right"></i> Home</a></li>
+          <li><a href="#about"><i class="fas fa-angle-right"></i> About Doctor</a></li>
+          <li><a href="#services"><i class="fas fa-angle-right"></i> Services</a></li>
+          <li><a href="#conditions"><i class="fas fa-angle-right"></i> Conditions Treated</a></li>
+          <li><a href="#testimonials"><i class="fas fa-angle-right"></i> Patient Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services"><i class="fas fa-angle-right"></i> Women's Health</a></li>
+          <li><a href="#services"><i class="fas fa-angle-right"></i> Pediatric Care</a></li>
+          <li><a href="#services"><i class="fas fa-angle-right"></i> Mental Wellbeing</a></li>
+          <li><a href="#services"><i class="fas fa-angle-right"></i> Skin & Allergy</a></li>
+          <li><a href="#services"><i class="fas fa-angle-right"></i> Chronic Disorders</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get in Touch</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> 12-B, Gulberg III,<br>Lahore, Pakistan</li>
+          <li><i class="fas fa-phone-alt"></i> +92 300 1234567</li>
+          <li><i class="fas fa-envelope"></i> info@drfaizahanif.com</li>
+          <li><i class="fas fa-clock"></i> Mon–Sat: 9 AM – 8 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 Dr. Faiza Hanif — Homeopathic Clinic. All rights reserved. | Crafted with <i class="fas fa-heart" style="color:var(--gold);"></i> for natural healing
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+  /* ===== Loader ===== */
+  window.addEventListener('load', () => {
+    setTimeout(() => document.getElementById('loader').classList.add('hidden'), 400);
+  });
+
+  /* ===== Mobile Menu ===== */
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    menuToggle.classList.toggle('open');
+    const icon = menuToggle.querySelector('i');
+    icon.className = navLinks.classList.contains('open') ? 'fas fa-times' : 'fas fa-bars';
+  });
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuToggle.querySelector('i').className = 'fas fa-bars';
+    });
+  });
+
+  /* ===== Active nav link on scroll ===== */
+  const sections = document.querySelectorAll('section[id]');
+  const navAnchors = document.querySelectorAll('.nav-links a:not(.btn)');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      const top = s.offsetTop - 120;
+      if (window.scrollY >= top) current = s.id;
+    });
+    navAnchors.forEach(a => {
+      a.classList.remove('active');
+      if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+    });
+  });
+
+  /* ===== Scroll reveal ===== */
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        revealObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  /* ===== Date picker min = today ===== */
+  const dateField = document.getElementById('dateField');
+  if (dateField) {
+    const today = new Date().toISOString().split('T')[0];
+    dateField.min = today;
+  }
+
+  /* ===== Testimonial Slider ===== */
+  const slides = document.getElementById('testimonialSlides');
+  const totalSlides = slides.children.length;
+  const dotsContainer = document.getElementById('sliderDots');
+  let currentSlide = 0;
+
+  // Build dots
+  for (let i = 0; i < totalSlides; i++) {
+    const dot = document.createElement('button');
+    dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+    if (i === 0) dot.classList.add('active');
+    dot.addEventListener('click', () => goToSlide(i));
+    dotsContainer.appendChild(dot);
+  }
+
+  function goToSlide(index) {
+    currentSlide = (index + totalSlides) % totalSlides;
+    slides.style.transform = `translateX(-${currentSlide * 100}%)`;
+    document.querySelectorAll('#sliderDots button').forEach((d, i) => {
+      d.classList.toggle('active', i === currentSlide);
+    });
+  }
+  document.getElementById('nextBtn').addEventListener('click', () => goToSlide(currentSlide + 1));
+  document.getElementById('prevBtn').addEventListener('click', () => goToSlide(currentSlide - 1));
+
+  // Auto-play
+  let autoSlide = setInterval(() => goToSlide(currentSlide + 1), 6000);
+  document.querySelector('.testimonial-slider').addEventListener('mouseenter', () => clearInterval(autoSlide));
+  document.querySelector('.testimonial-slider').addEventListener('mouseleave', () => {
+    autoSlide = setInterval(() => goToSlide(currentSlide + 1), 6000);
+  });
+
+  /* ===== FAQ Accordion ===== */
+  document.querySelectorAll('.faq-item').forEach(item => {
+    item.querySelector('.faq-q').addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* ===== Appointment Form ===== */
+  const form = document.getElementById('appointmentForm');
+  const formMessage = document.getElementById('formMessage');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = form.name.value.trim();
+    const phone = form.phone.value.trim();
+    const date = form.date.value;
+    const time = form.time.value;
+    const type = form.type.value;
+
+    if (!name || !phone || !date || !time || !type) {
+      alert('Please fill in all required fields.');
+      return;
+    }
+    const phonePattern = /^[0-9+\-\s]{7,}$/;
+    if (!phonePattern.test(phone)) {
+      alert('Please enter a valid phone number.');
+      return;
+    }
+    formMessage.classList.add('success');
+    formMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setTimeout(() => formMessage.classList.remove('success'), 8000);
+    form.reset();
+  });
+</script>
+</body>
+</html>
